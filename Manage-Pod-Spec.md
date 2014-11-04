@@ -1,5 +1,3 @@
-# Creating a new podspec version
-
 1. Complete and commit all changes for the new version in the dev branch. Updating the podspec should be the *very last step*.
 2. Update `s.version` in the Office365.podspec file in the root of the repo in the dev branch as the final commit.
 
