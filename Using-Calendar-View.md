@@ -24,7 +24,7 @@ NSDate *endDate;
 NSString *calendarId;
 ...
 
-[[[[self.Client getMe] getCalendars] getById: calendarId] getCalendarView ]
+[[[[[[[self.Client getMe] getCalendars] getById: calendarId] getCalendarView ]
                 addCustomParameters:@"startdatetime" :startDate ] 
                 addCustomParameters:@"enddatetime" :endDate ] 
                 read:^(NSArray<MSOutlookEvent> *events, MSODataException *error) {
