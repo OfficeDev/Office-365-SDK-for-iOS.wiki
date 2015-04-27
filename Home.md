@@ -1,1 +1,1 @@
-Welcome to the o365sdk-ios wiki!
+For information on topics related to the Office 365 SDK for iOS, choose one of the topics from the sidebar on the right.
