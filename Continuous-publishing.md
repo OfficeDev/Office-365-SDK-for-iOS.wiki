@@ -2,7 +2,7 @@ The iOS SDK is currently in **preview**. The repo is tagged and an updated podsp
 
 Work in progress takes place in the `dev` branch. Stable work is merged into `master`.
 
-We follow [Semantic Versioning], but that doesn't mean much since we're still before v1.0.0. So instead, we increment the build number (i.e. the x in `0.0.x`) for updates which we believe are backwards compatible, and we increment the minor number (i.e. the y in `0.y.0`) for updates which introduce breaking changes.
+We follow [Semantic Versioning], but that doesn't mean much since we're still before v1.0.0. So instead, we increment the build number (i.e. the `x` in `0.0.x`) for updates which we believe are backwards compatible, and we increment the minor number (i.e. the `y` in `0.y.0`) for updates which introduce breaking changes.
 
 [Semantic Versioning]: http://semver.org
 
